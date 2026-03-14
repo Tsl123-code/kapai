@@ -1,0 +1,14 @@
+kapai.zip
+
+# build artifacts
+*.pch
+*.pdb
+Debug.win32/
+
+.vs/
+**/.vs/
+*.ipch
+*.suo
+*.VC.db
+.DS_Store
+__MACOSX/
